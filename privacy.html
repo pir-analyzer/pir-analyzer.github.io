@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 · 수업참여도 분석기</title>
+<style>
+  :root { --ink:#1f2333; --muted:#5d6377; --line:#e3e5ee; --accent:#3f51b5; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#f6f7fb; color:var(--ink); font:17px/1.8 "Malgun Gothic","Apple SD Gothic Neo",sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 18px 80px; }
+  h1 { font-size:28px; margin:0 0 4px; color:#1a237e; }
+  .date { color:var(--muted); margin:0 0 24px; }
+  section { background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px 24px; margin:14px 0; }
+  h2 { font-size:20px; margin:0 0 8px; }
+  ul { padding-left:24px; margin:6px 0; }
+  li { margin:4px 0; }
+  table { border-collapse:collapse; width:100%; font-size:15px; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:#f3f4f9; }
+  a { color:var(--accent); }
+  footer { margin-top:28px; font-size:15px; color:var(--muted); text-align:center; }
+</style>
+</head>
+<body>
+<main>
+  <h1>개인정보처리방침</h1>
+  <p class="date">수업참여도 분석기 · 시행일 2026년 12월 11일</p>
+
+  <section>
+    <h2>1. 이 방침이 다루는 것</h2>
+    <p>이 방침은 Windows용 프로그램 「수업참여도 분석기」(이하 '프로그램')가 구글 계정 연결로 받는 정보와 프로그램이 다루는 관찰 기록을 어떻게 사용하고 보관하는지 설명합니다. 프로그램을 만든 사람(이하 '제작자')은 별도의 서버를 운영하지 않으며, 사용자의 정보를 받거나 보관하지 않습니다.</p>
+  </section>
+
+  <section>
+    <h2>2. 구글 계정 연결로 받는 권한과 쓰임</h2>
+    <table>
+      <tr><th>권한</th><th>쓰임</th></tr>
+      <tr><td>구글 드라이브 — 이 앱으로 만든 파일만 (drive.file)</td>
+          <td>학교의 관찰 기록 시트를 새로 만들고, 그 시트에 기록을 읽고 씁니다. 사용자가 직접 만들었거나 다른 앱이 만든 드라이브 파일은 볼 수 없습니다.</td></tr>
+      <tr><td>이메일 주소 확인 (userinfo.email, openid)</td>
+          <td>어느 구글 계정이 연결되어 있는지 프로그램 화면에 보여 주는 데만 씁니다.</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>3. 프로그램이 다루는 정보와 저장 위치</h2>
+    <ul>
+      <li><b>관찰 기록</b>(학생 이름·학년·반, 담임·특수교사 이름, 수업유형·과목·날짜, 간격별 관찰 결과, 관찰자 이름과 비밀번호 해시값): 연결한 구글 계정의 드라이브에 있는 관찰 기록 시트에만 저장됩니다.</li>
+      <li><b>구글 연결 정보</b>(로그인 토큰)와 학교 설정(학교 이름, 교표 그림, 관리자 비밀번호 해시값): 프로그램을 설치한 컴퓨터의 프로그램 폴더에 저장됩니다. 학교가 만든 설정 파일(.pir)에도 함께 들어 있으므로, 이 파일은 같은 학교 선생님께만 전달해야 합니다.</li>
+      <li><b>수업 영상</b>: 사용자의 컴퓨터에서 재생만 하며 업로드하거나 복사하지 않습니다.</li>
+      <li>비밀번호는 원문이 아니라 솔트를 더한 해시값으로만 저장합니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. 제3자 제공과 전송</h2>
+    <ul>
+      <li>프로그램은 구글 시트·드라이브·로그인 서비스 외에는 어떤 곳에도 정보를 보내지 않습니다.</li>
+      <li>제작자는 관찰 기록, 구글 계정 정보, 사용 기록을 받지 않으며 광고·분석 도구를 쓰지 않습니다.</li>
+      <li>구글 API로 받은 정보를 판매하거나 광고에 쓰거나 사람이 열람하도록 넘기지 않습니다.</li>
+    </ul>
+    <p>수업참여도 분석기가 Google API로부터 받은 정보를 사용하고 다른 앱으로 전송하는 것은 제한적 사용 요구사항을 포함한
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 준수합니다.</p>
+  </section>
+
+  <section>
+    <h2>5. 보관 기간과 삭제</h2>
+    <ul>
+      <li>관찰 기록은 학교가 프로그램의 데이터 관리 화면이나 구글 드라이브에서 지울 때까지 그 학교 드라이브에 남습니다. 시트 파일을 지우면 모든 기록이 삭제됩니다.</li>
+      <li>프로그램을 제거하면 컴퓨터에 저장된 연결 정보와 설정도 함께 지워집니다.</li>
+      <li>연결 권한은 언제든 <a href="https://myaccount.google.com/permissions">구글 계정 → 보안 → 타사 앱 액세스</a>에서 「수업참여도 분석기」를 선택해 해제할 수 있습니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. 학교의 역할</h2>
+    <p>관찰 기록에는 학생 정보가 들어가므로, 이를 수집·이용하는 학교가 관련 법령과 학교의 개인정보 처리 절차(수업 촬영 동의 등)를 따라야 합니다. 꼭 필요하지 않다면 학생 이름 대신 번호나 가명을 쓰기를 권장합니다.</p>
+  </section>
+
+  <section>
+    <h2>7. 문의와 변경</h2>
+    <p>문의: <a href="mailto:piranalysis5@gmail.com">piranalysis5@gmail.com</a></p>
+    <p>이 방침이 바뀌면 이 페이지에 새 시행일과 함께 알립니다.</p>
+  </section>
+
+  <footer><a href="index.html">수업참여도 분석기 홈</a></footer>
+</main>
+</body>
+</html>
